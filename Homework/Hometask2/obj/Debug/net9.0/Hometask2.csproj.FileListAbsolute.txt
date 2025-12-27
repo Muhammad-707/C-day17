@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\obj\Debug\net9.0\Hometask2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\obj\Debug\net9.0\Hometask2.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\obj\Debug\net9.0\Hometask2.AssemblyInfo.cs
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\obj\Debug\net9.0\Hometask2.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\bin\Debug\net9.0\Hometask2.exe
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\bin\Debug\net9.0\Hometask2.deps.json
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\bin\Debug\net9.0\Hometask2.runtimeconfig.json
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\bin\Debug\net9.0\Hometask2.dll
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\bin\Debug\net9.0\Hometask2.pdb
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\obj\Debug\net9.0\Hometask2.dll
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\obj\Debug\net9.0\refint\Hometask2.dll
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\obj\Debug\net9.0\Hometask2.pdb
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\obj\Debug\net9.0\Hometask2.genruntimeconfig.cache
+C:\Users\user\Desktop\C# day17\Homework\Hometask2\obj\Debug\net9.0\ref\Hometask2.dll
